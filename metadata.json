@@ -1,0 +1,5 @@
+{
+  "name": "Análisis de Competencia Digital IA",
+  "description": "Una aplicación para realizar análisis de competencia en publicidad digital. El usuario introduce la marca, categoría y país, y la IA genera un informe completo con gráficos, tablas y explicaciones cualitativas.",
+  "requestFramePermissions": []
+}
